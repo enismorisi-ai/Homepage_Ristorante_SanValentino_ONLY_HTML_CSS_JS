@@ -1,0 +1,1260 @@
+/* Custom properties */
+:root{
+    --acc: #8b1e3f;
+    --romantic: rgb(232, 199, 200);
+    --icons: #c9a66b;
+    --hero: #4a0e1f;
+    --bordeaux: #6a1f24;
+    --light_bordeaux: #a84a57;
+    --whiteC: #f0eded;
+    --cream: #f8e9d6;
+    --light-cream: #F7EFE7;
+    --blackC: #111111;
+}
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+/* Classi generiche */
+.t-whiteC{
+    color: var(--whiteC);
+}
+.t-blackC{
+    color: var(--blackC);
+}
+.t-acc{
+    color: var(--acc);
+}
+.t-romantic{
+    color: var(--romantic);
+}
+.t-icons{
+    color: var(--icons);
+}
+.t-hero{
+    color: var(--hero);
+}
+.t-bordeaux{
+    color: var(--bordeaux);
+}
+.t-cream{
+    color: var(--cream);
+}
+.t-light_bordeaux{
+    color: var(--light_bordeaux);
+}
+h2,h3,h4{
+    font-family: "Lora", serif;
+}
+.my-5{
+    margin: 0px 3rem;
+}
+.my-3{
+    margin: 0px 1rem;
+}
+.mt-5{
+    margin-top: 3rem;
+}
+.mt-4{
+    margin-top: 1.5rem;
+}
+.mt-3{
+    margin-top: 1rem;
+}
+.mb-5{
+    margin-bottom: 3rem;
+}
+.mb-4{
+    margin-bottom: 1.5rem;
+}
+.mb-3{
+    margin-bottom: 1rem;
+}
+.mb-1{
+    margin-bottom: 0.25rem;
+}
+.mx-0{
+    margin-left: 0;
+    margin-right: 0;
+}
+.m-0{
+    margin: 0;
+}
+.p-0{
+    padding: 0;
+}
+.mx-5{
+    margin: 0px 3rem;
+}
+.mx-4{
+    margin: 0px 1.5rem;
+}
+.mx-3{
+    margin: 0px 1rem;
+}
+.me-5{
+    margin: 0px 3rem 0px 0px;
+}
+.me-4{
+    margin: 0px 1.5rem 0px 0px;
+}
+.py-5{
+    padding-top: 3rem; 
+    padding-bottom: 3rem; 
+}
+.py-2{
+    padding-top: 0.5rem; 
+    padding-bottom: 0.5rem; 
+}
+.pt-5{
+    padding-top: 3rem; 
+}
+.pb-5{
+    padding-bottom: 3rem;
+}
+.pb-4{
+    padding-bottom: 1.5rem;
+}
+.pb-3{
+    padding-bottom: 1rem;
+}
+/* NAVBAR */
+.navbarCustom{
+    min-height:80px;
+    box-shadow: 0px 5px 10px var(--icons);
+    background: rgba(20,20,20,0.55);
+    backdrop-filter: blur(6px);
+    transition: background 0.3s;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+}
+.navbarCustom:hover{
+    background: rgba(20,20,20,0.8);
+}
+.navbar_links{
+    display: flex;
+    /* background-color: #231698; */
+    justify-content: center;
+    align-items: center;
+}
+.navbar_links li{
+    list-style: none;
+    margin-right: 20px;
+}
+
+.nav_link_custom{
+    text-decoration: none;
+    color: #f8e9d6;
+    transition: 0.3s;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+.nav_link_custom:hover{
+    color: var(--icons);
+    /* color: #d4a373; */
+}
+.logoContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    min-height: 80px;
+    text-decoration: none;
+}
+.titleLogo{
+    letter-spacing: 9px;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+.subtitleLogo{
+    font-size: 13px;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+    text-transform: uppercase;
+    transform: translateX(-4px);
+}
+.transitionToggler{
+    transition: 0.3s;
+}
+.turnMenuToggler{
+    transform: rotate(180deg);
+}
+
+
+
+/* HERO */
+.hero{
+    background:radial-gradient(rgba(17,17,17,0.6), rgba(232,199,200,0.3)) ,url('../media/romantic-Italian-tav.png');
+    /* background-size: 100%; */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 100% 50%;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.preTitleHero{
+    font-size: 14px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+    width: 100%;
+}
+.preTitleHero > span{
+    color: var(--romantic);
+    font-weight: bold;
+}
+.hero_title{
+    position: relative;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 70px;
+    text-shadow: 0px 2px 6px var(--icons);
+}
+
+.hero_title::after{
+    content: '';
+    height: 3px;
+    width: 100px;
+    background-color: var(--romantic);
+    position: absolute;
+    top: 110%;
+    right: 50%;
+    transform: translateX(50%);
+}
+.hero_desc{
+    display: block;
+    width: 26%;
+    text-align: center;
+    line-height: 1.5;
+}
+.hero_btn_custom{
+    padding: 18px 32px;
+    font-size: 18px;
+    background-color: #f8e7e7;
+    color: var(--blackC);
+    border: none;
+    border-radius: 15px;
+    /* margin-top: ; */
+    animation: soft_pulse 2.5s infinite linear;
+    transition: 0.5s;
+    font-weight: bold;
+    word-spacing: 1px;
+    position: relative;
+    top: 30px;
+    text-transform: uppercase;
+}
+.hero_btn_custom:hover{
+    box-shadow: 0 6px 10px var(--blackC);
+    top: 28px;
+}
+
+/* Chi siamo  */
+.chiSiamo{
+    display: flex;
+    justify-content: center;
+    padding: 60px 0;
+    background-color: var(--light-cream);
+}
+.chiSiamo_text{
+    width:40%;
+    display: flex;
+    flex-direction: column;
+    padding:0 30px;
+}
+.chiSiamo_text_overtitle{
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    color: var(--light_bordeaux);
+    font-size: 18px;
+}
+.chiSiamo_text_title{
+    margin-bottom: 48px;
+    color: var(--bordeaux);
+    font-size: 32px;
+    position: relative;
+}
+.chiSiamo_text_title::after{
+    content: '';
+    height: 4px;
+    width: 120px;
+    background-color: var(--bordeaux);
+    position: absolute;
+    top: 130%;
+    /* right:50%; */
+    /* transform: translateX(50%); */
+    left: 0%;
+}
+
+.chiSiamo_text_p{
+    line-height: 1.9;
+    border-left: 2px solid var(--icons);
+    padding-left: 8px;
+}
+.chiSiamo_info_container{
+    display: flex;
+    justify-content: start;
+}
+.chiSiamo_info > span{
+    display: inline-block;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: var(--icons);
+    /* text-shadow: 2px 1px 1px black; */
+    position: relative;
+}
+.chiSiamo_info > span::after{
+    content: "\2764";
+    position: absolute;
+    font-size: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 130%;
+}
+
+.chiSiamo_info > p{
+    text-transform: uppercase;
+}
+.chiSiamo_info:nth-of-type(1){
+    margin-right: 100px;
+}
+.chiSiamo_imgs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:40%;
+    position: relative;
+    margin-left: 5%;
+}
+.carbonaraImg{
+    position: absolute;
+    top: 0;
+    left:0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    background: linear-gradient(rgba(139, 30, 63, 0.15), rgba(139, 30, 63, 0.1)), url('../media/carbonaraOp.png');
+    background-size: cover;
+    background-position: 50% 100%;
+    border: 4px solid var(--icons);
+}
+.colosseoImg{
+    position: absolute;
+    z-index: 2;
+    top: 60%;
+    right: 60%;
+    left: -8%;
+    bottom: -8%;
+    /* bottom: 0;
+    left: 0;
+    transform: translateX(-30px);
+    height: 50%;
+    width: 50%; */
+    background: linear-gradient(rgba(139, 30, 63, 0.1), rgba(139, 30, 63, 0.1)), url('../media/colosseoFromBelow.png');
+    background-size: cover;
+    border: 5px solid var(--icons);
+}
+
+
+/* MENU DI SAN VALENTINO */
+.menuSection{
+    padding: 60px 0px;
+    background-color: rgba(232, 199, 200, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+}
+.menuSection>h3{
+    text-align: center;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.menuSection > h2{
+    text-align: center;
+    margin-top: 7px;
+    margin-bottom: 12px;
+    font-size: 32px;
+    position: relative;
+}
+.menuSection > h2::after{
+    content: '';
+    height: 4px;
+    width: 80px;
+    background-color: var(--acc);
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.menuSection > p{
+    font-size: 18px;
+}
+.rowMenu{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.menuCardContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.menuCard{
+    background-color: var(--whiteC);
+    width: 40%;
+    min-height: 430px;
+    padding: 20px;
+    box-shadow: 0px 5px 8px 2px rgba(139, 30, 63, 0.349);
+    transition: 0.5s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center; 
+    margin-bottom: 60px;
+}
+/* .menuCard p:nth-child(2){
+color:var(--light_bordeaux);
+padding: 10px;
+border: 2px solid var(--icons);
+} */
+.card1{
+    margin-right: 3rem;
+    /* margin-bottom: 3rem; */
+}
+.card3{
+    margin-right: 3rem;
+}
+.menuCard:hover{
+    transform: translateY(-10px);
+}
+.menu_img_container{
+    width: 90%;
+    overflow: hidden;
+    position: relative;
+}
+.menuCard_overlay{
+    position: absolute;
+    top:0;
+    left:0;
+    bottom:0;
+    right:0;
+    background-color: var(--romantic);
+    opacity: 0;
+    transition: 0.3s;
+}
+.menu_img_container:hover .menuCard_overlay{
+    opacity: 0.18;
+}
+.menu_img_container:hover .menuCardImg{
+    transform: scale(1.1);
+}
+.menuCardImg{
+    width: 100%;
+    height: 260px;
+    object-fit:cover;
+    transition: 0.3s;
+}
+.menuDescription{
+    text-align: center;
+    line-height: 1.6;
+}
+.menuDescription > strong{
+    color: var(--acc);
+}
+.menuBtnContainer{
+    display: flex;
+    justify-content: center;
+}
+.menuBtn{
+    padding: 12px 30px;
+    height: 60px;
+    border-radius: 15px;
+    border: 3px solid var(--acc);
+    color: var(--acc);
+    background-color: transparent;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.4s;
+    text-transform: uppercase;
+}
+.menuBtn:hover{
+    background-color: var(--acc);
+    color: white;
+}
+
+/* Esperienza romantica */
+.romexpSec{
+    background-color: var(--light-cream);
+    padding: 60px 0px;
+    width: 100%;
+}
+.romexpSec_row{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+.romexpSec_img-container{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    width: 45%;
+}
+.romexpImg{
+    width: 90%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+.romexpSec_text-container{
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    /* background-color: rgba(59, 59, 152, 0.581); */
+    padding-left: 30px;
+}
+.romexp_title{
+    text-align: center;
+    position: relative;
+    font-size: 32px;
+}
+.romexp_title::after{
+    content: '';
+    height: 4px;
+    width: 120px;
+    background-color: var(--bordeaux);
+    position: absolute;
+    top: 100%;
+    right:50%;
+    transform: translateX(50%);
+}
+.romexpOpenP{
+    font-size: 20px;
+}
+.romexpP{
+    position: relative;
+    font-size: 18px;
+}
+.romexpP::before{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: -31px;
+    content: "\2764"; /* Codice Unicode per il cuore */
+    font-size: 1.2rem;
+    color: var(--acc);
+}
+
+/* Recensioni d'amore */
+.recensioni{
+    background-color: var(--romantic);
+    width: 100%;
+}
+.recensioniOverTitle{
+    text-align: center;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+.recensioniOverTitle + h2{
+    text-align: center;
+    font-size: 32px;
+    position: relative;
+}
+.recensioniOverTitle + h2::after{
+    content: '';
+    height: 4px;
+    width: 80px;
+    background-color: var(--acc);
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.testimonial_parent_div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* background-color: beige; */
+}
+.testimonial_img{
+    width: 180px;
+    border: 5px solid var(--hero);
+    border-radius: 50%;
+}
+.testimonial_p{
+    display: block;
+    width: 50%;
+    position: relative;
+    color: #4a3f3f;
+    text-align: center;
+    font-size: 24px;
+    line-height: 1.8;
+    /* background-color: wheat; */
+    margin-bottom: 15px;
+}
+.testimonial_p::after{
+    content: '';
+    height: 2px;
+    width: 80px;
+    background-color: var(--acc);
+    position: absolute;
+    top: 103%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.testimonial_control{
+    display: inline-block;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background-color: var(--acc);
+    cursor: pointer;
+    opacity: 0.5;
+}
+.active{
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+/* Prenotazione */
+.prenotazione{
+    background-color: var(--hero);
+    width: 100%;
+}
+.prenotazioneCentro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.prenotazioneCentroWarning{
+    margin-bottom: 13px;
+    font-size: 18px;
+}
+.prenotazioneCentroWarning > strong{
+    text-transform: uppercase;
+}
+.prenotazione_btn{
+    padding: 18px 32px;
+    border-radius: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0px 1px 14px var(--icons);
+    background-color: var(--icons);
+    color: var(--hero);
+    border: none;
+    transition: 0.3s;
+    text-transform: uppercase;
+    font-size: 17px;
+}
+.prenotazione_btn:hover{
+    transform: scale(1.1);
+    box-shadow: none;
+    animation-name: pulse;
+    animation: pulse 2s ease infinite;
+}
+.prenotazione_title{
+    position: relative;
+    font-size: 40px;
+    text-align: center;
+}
+.prenotazione_title::after{
+    content: '';
+    height: 3px;
+    width: 120px;
+    background-color: var(--romantic);
+    position: absolute;
+    top: 120%;
+    right: 50%;
+    transform: translateX(50%);
+}
+.prenotazione_txt{
+    width: 50%;
+    display: inline-block;
+    text-align: center;
+    line-height: 2;
+    font-size: 18px;
+}
+.prenotazioneIconColumns{
+    display: flex;
+    justify-content: center;
+    width: 50%;
+}
+.prenotazioneIconColumn{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.prenotazioneIconColumn:nth-of-type(2){
+    margin: 0px 3%;
+}
+.icon-container{
+    background-color: var(--hero);
+    border: 1px solid var(--icons);
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.4s !important;
+    cursor: pointer;
+}
+.icon-container:hover{
+    background: var(--icons);
+}
+.icon-container:hover .customIcon{
+    color: var(--hero);
+}
+.customIcon{
+    font-size: 27px;
+    color: var(--icons);
+    transition: 0.4s;
+}
+.icon_feature{
+    font-size: 17px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* Footer  */
+.footer{
+    background-color: var(--light-cream);
+    width: 100%;
+}
+.footerRow{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    
+}
+.footerColumn{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+.footerColumn > .subtitleLogo{
+    transform: translateX(0px);
+    margin-top: 3px;
+}
+.footerColumn > h5{
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 18px;
+    color: var(--blackC);
+}
+/* .footerColumn:nth-of-type(2) > h5{
+text-align: start;
+} */
+.footerColumn > address > i{
+    margin-right: 6px;
+}
+.date_container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.footer_end{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;  
+}
+.footerLine{
+    border-top: 2px solid var(--romantic);
+}
+.policies{
+    display: flex;
+}
+.policies > li{
+    list-style: none;
+}
+.policyLink{
+    color: var(--hero);
+    transition: 0.3s;
+    font-size: 15px;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+.policyLink:hover{
+    color: var(--acc);
+}
+.copyright{
+    font-size: 15px;
+}
+
+
+
+/* Animazioni */
+@keyframes pulse{
+    0%{
+        transform: scale(1);
+    }
+    20%{
+        transform: scale(1.1);
+    }
+    40%{
+        transform: scale(1);
+    }
+    60%{
+        transform: scale(1.1);
+    }
+    80%{
+        transform: scale(1);
+    }
+    90%{
+        transform: scale(1.1);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+@keyframes soft_pulse{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.05);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+
+/* Media Queries  */
+
+/* ExtraSmall devices */
+@media screen and (max-width: 576px){
+    /* Navbar */
+    .logoContainer{
+        display: none;
+    }
+    .navbar_links{
+        width: 100%;
+        font-size: 15px;
+        justify-content: center;
+    }
+    .navbar_links li:nth-of-type(4){
+        margin-right: 0px;
+    }
+    /* hero */
+    .hero_title{
+        font-size: 50px;
+        text-align: center;
+        width: 80%;
+    }
+    .preTitleHero > span{
+        color: var(--acc);
+        text-align: center;
+    }
+    .hero_desc{
+        width: 90%;
+    }
+    /* chi siamo  */
+    .chiSiamo{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .chiSiamo_text{
+        width: 80%;
+        margin-bottom: 40px;
+    }
+    .chiSiamo_imgs{
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+    }
+    .carbonaraImg{
+        position: static;
+        width: 100%;
+        height: 400px;
+        background-size: cover;
+        background-position: 50% 100%;
+    }
+    .colosseoImg{
+        margin-top: 40px;
+        position: static;
+        height: 400px;
+        width: 80%;
+        background-position: center center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    
+    /* menu */
+    .menuCard {
+        width: 70%;
+    }
+    .card1{
+        margin-right: 0;
+    }
+    .card3{
+        margin-right: 0;
+    }
+    .menuSection>h3{
+        text-align: center;
+    }
+    
+    /* romantic experience */
+    .romexpSec_row{
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+    .romexpSec_img-container{
+        width: 100%;
+    }
+    .romexpImg{
+        width: 90%;
+    }
+    .romexpSec_text-container{
+        width: 90%;
+        align-items: center;
+        margin-bottom: 40px;        
+    }
+    .romexpOpenP{
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .romexpP{
+        box-shadow: 3px 3px 10px var(--romantic);
+        padding: 14px;
+        display:inline-block;
+        width: 80%;
+    }
+    .romexpP::before{
+        left: -20px;
+    }
+    /* testimonial  */
+    .testimonial_p{
+        width: 90%;
+    }
+    .testimonial_p::after{
+        content: '';
+        height: 2px;
+        width: 80px;
+        background-color: var(--acc);
+        position: absolute;
+        top: 100%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    /* prenotazione  */
+    .prenotazioneIconColumns{
+        width: 100%;
+    }
+    .prenotazione_title{
+        font-size: 32px;
+    }
+    .prenotazioneCentroWarning{
+        text-align: center;
+    }
+    .prenotazione_title{
+        text-align: center;
+    }
+    .prenotazione_txt{
+        width: 90%;
+    }
+    .icon-container{
+        height: 60px;
+        width: 60px;
+    }
+    .customIcon{
+        font-size: 20px;
+    }
+    .icon_feature{
+        font-size: 14px;
+    }
+    /* Footer  */
+    .footerRow{
+        flex-direction: column;
+        align-items: start;
+    }
+    .footerColumn{
+        width: 90%;
+        padding-left: 10px;
+    }
+    .subtitleLogo{
+        text-transform: uppercase;
+        transform: translateX(0px);
+        margin-top: 4px;
+        /* background-color: yellow; */
+    }
+    .subtitleLogo + p{
+        line-height: 1.5;
+    }
+    .footerColumn > h5{
+        text-align: start;
+        font-size: 16px;
+    }
+} 
+
+/* Small */
+@media screen and (min-width: 576px) and (max-width: 768px){
+    /* navbar */
+    .logoContainer{
+        width: 35%;
+    }
+    .logoContainer .subtitleLogo{
+        transform: translateX(-5px);
+    }
+    /* hero  */
+    .hero_title{
+        font-size: 60px;
+        text-align: center;
+    }
+    .preTitleHero{
+        text-align: center;
+        
+    }
+    .hero_desc{
+        width: 80%;
+    }
+    /* chi siamo  */
+    .chiSiamo{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .chiSiamo_text{
+        width: 80%;
+        margin-bottom: 40px;
+    }
+    .chiSiamo_imgs{
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+    }
+    .carbonaraImg{
+        position: static;
+        width: 100%;
+        height: 400px;
+        background-size: cover;
+        background-position: 50% 100%;
+    }
+    .colosseoImg{
+        margin-top: 40px;
+        position: static;
+        height: 400px;
+        width: 50%;
+        background-position: center center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    /* menu */
+    .menuCard {
+        width: 70%;   
+        margin-right: 0 !important;
+    }
+    .card1{
+        margin-right: 0;
+    }
+    .card3{
+        margin-right: 0;
+    }
+    .menuSection>h3{
+        text-align: center;
+    }
+    /* romantic experience  */
+    .romexpSec_row{
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+    .romexpSec_img-container{
+        width: 100%;
+    }
+    .romexpImg{
+        width: 90%;
+    }
+    .romexpSec_text-container{
+        width: 90%;
+        align-items: center;
+        margin-bottom: 40px;        
+    }
+    .romexpOpenP{
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .romexpP{
+        box-shadow: 3px 3px 10px var(--romantic);
+        padding: 14px;
+        display:inline-block;
+        width: 80%;
+    }
+    .romexpP::before{
+        left: -20px;
+    }
+    /* testimonial  */
+    .testimonial_p{
+        width: 90%;
+    }
+    /* prenotazione  */
+    .prenotazioneIconColumns{
+        width: 90%;
+    }
+    .prenotazione_title{
+        font-size: 36px;
+    }
+    .prenotazione_txt{
+        width: 80%;
+    }
+    .icon-container{
+        height: 80px;
+        width: 80px;
+    }
+    .customIcon{
+        font-size: 28px;
+    }
+    .icon_feature{
+        font-size: 16px;
+    }
+    /* footer  */
+    .footerRow{
+        flex-direction: column;
+        align-items: start;
+    }
+    .footerColumn{
+        width: 90%;
+        padding-left: 2%;
+    }
+    .subtitleLogo{
+        text-transform: uppercase;
+        transform: translateX(0px);
+        margin-top: 4px;
+        /* background-color: yellow; */
+    }
+    .subtitleLogo + p{
+        line-height: 1.5;
+    }
+    .footerColumn > h5{
+        text-align: start;
+        font-size: 16px;
+    }
+}
+
+/* Medium  */
+@media screen and (min-width: 768px) and (max-width: 991px){
+    /* navbar */
+    .logoContainer{
+        width: 35%;
+    }
+    .logoContainer .subtitleLogo{
+        transform: translateX(-5px);
+    }
+    /* hero  */
+    .hero_desc{
+        width: 60%;
+    }
+    .preTitleHero{
+        text-align: center;
+    }
+    /* chi siamo  */
+    .chiSiamo_imgs{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width:40%;
+        position: relative;
+        margin-left: 5%;
+    }
+    .carbonaraImg{
+        background-position: 50% 100%;
+    }
+    .colosseoImg{
+        top: 60%;
+        right: 30%;
+        left: -8%;
+        bottom: -8%;
+    }
+    /* menu  */
+    .menuSection>h3{
+        text-align: center;
+    }
+    /* romantic experience */
+    .romexpP{
+        box-shadow: 3px 3px 10px var(--romantic);
+        padding: 14px;
+        display:inline-block;
+        width: 80%;
+    }
+    .romexpP::before{
+        left: -20px;
+    }
+    /* testimonial  */
+    .testimonial_p{
+        width: 80%;
+    }
+    /* prenotazione  */
+    .prenotazione_title{
+        font-size: 36px;
+    }
+    .prenotazione_txt{
+        width: 80%;
+    }
+    .prenotazioneIconColumns{
+        display: flex;
+        justify-content: center;
+        width: 80%;
+    }
+    .prenotazioneIconColumn{
+        width: 30%;
+    }
+    .prenotazioneIconColumn:nth-of-type(2){
+        margin: 0px;
+    }
+    .icon-container{
+        height: 80px;
+        width: 80px;
+    }
+    .customIcon{
+        font-size: 28px;
+    }
+    .icon_feature{
+        font-size: 16px;
+    }
+    /* footer  */
+    .subtitleLogo{
+        transform: translateX(2px);
+    }
+    .footerColumn{
+        width: 32%;
+    }
+    .footerColumn > h5{
+        text-align: start;
+        font-size: 16px;
+    }
+    .footerColumn:nth-of-type(1){
+        padding-left: 16px;
+    }
+    .footerColumn:nth-of-type(3){
+        padding-left: 20px;
+    }
+}
+
+/* From lg to xxl */
+@media screen and (min-width: 992px){
+    
+}
